@@ -136,20 +136,12 @@ export default function Footer() {
               <LogoMark bodyFill="white" accentFill="#12D9DE" className="h-4 w-auto opacity-40" />
             </p>
             <div className="flex items-center gap-6">
-              <Link
-                href="/privacy"
-                className="font-body text-[13px] text-white/20 hover:text-white/50
-                           transition-colors duration-200"
-              >
+              <span className="font-body text-[13px] text-white/15 cursor-default">
                 Privacy Policy
-              </Link>
-              <Link
-                href="/terms"
-                className="font-body text-[13px] text-white/20 hover:text-white/50
-                           transition-colors duration-200"
-              >
+              </span>
+              <span className="font-body text-[13px] text-white/15 cursor-default">
                 Terms of Service
-              </Link>
+              </span>
             </div>
           </div>
 
