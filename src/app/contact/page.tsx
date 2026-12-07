@@ -67,7 +67,7 @@ export default function ContactPage() {
                 <p className="font-body text-white/35 text-sm leading-relaxed max-w-sm">
                   A non-profit or education institution?{" "}
                   <Link
-                    href="/#social-impact"
+                    href="/non-profit"
                     className="text-brand-primary hover:text-brand-primary-hover transition-colors duration-200"
                   >
                     We have dedicated community rates.

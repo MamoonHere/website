@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LogoMark, ScrollAnchor } from "@/components/ui";
+import { LogoMark } from "@/components/ui";
 import { WaveRings } from "@/components/layout";
 import { TECH_LOGOS } from "@/constants";
 
@@ -78,15 +78,15 @@ export default function Hero() {
         </div>
 
         <div className="mb-10 animate-hero-fade-up [animation-delay:550ms]">
-          <ScrollAnchor
-            targetId="social-impact"
+          <Link
+            href="/non-profit"
             className="group inline-flex items-center gap-3"
           >
             <span className="w-5 h-px bg-brand-primary shrink-0
                              group-hover:w-8 transition-all duration-300" />
             <span className="font-body text-lg text-white/55
                              group-hover:text-white/90 transition-colors duration-200">
-              Non-profit or education?{" "}
+              Non-profit or not-for-profit?{" "}
               <span className="text-white font-semibold">
                 We have dedicated rates.
               </span>
@@ -94,11 +94,11 @@ export default function Hero() {
             <span
               aria-hidden
               className="text-brand-primary/50 group-hover:text-brand-primary
-                         group-hover:translate-y-0.5 inline-block transition-all duration-200"
+                         group-hover:translate-x-1 inline-block transition-all duration-200"
             >
-              ↓
+              →
             </span>
-          </ScrollAnchor>
+          </Link>
         </div>
 
         <div className="animate-hero-fade-up [animation-delay:700ms]">

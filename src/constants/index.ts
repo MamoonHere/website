@@ -9,6 +9,7 @@ export const NAV_LINKS: NavLink[] = [
   { label: "TECHNOLOGIES",      href: "/technologies"    },
   { label: "AI AUDIT & STRATEGY", href: "/ai-audit-strategy" },
   { label: "INDUSTRIES",        href: "/industries"      },
+  { label: "NON PROFIT",        href: "/non-profit"      },
   { label: "COMPANY",           href: "/company"         },
 ];
 
