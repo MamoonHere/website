@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LogoMark, IconLinkedIn, IconX, IconGitHub } from "@/components/ui";
+import { LogoMark } from "@/components/ui";
 
 const FOOTER_SERVICES = [
   { label: "Custom Software", href: "/services" },
@@ -18,11 +18,6 @@ const FOOTER_COMPANY = [
   { label: "Contact", href: "/contact" },
 ];
 
-const SOCIAL_LINKS = [
-  { label: "LinkedIn", href: "https://linkedin.com", Icon: IconLinkedIn },
-  { label: "X / Twitter", href: "https://x.com", Icon: IconX },
-  { label: "GitHub", href: "https://github.com", Icon: IconGitHub },
-];
 
 export default function Footer() {
   return (
@@ -65,22 +60,6 @@ export default function Footer() {
               <p className="font-body text-white/45 text-base leading-relaxed mb-8 max-w-[280px]">
                 Engineering-led digital transformation for ambitious organisations.
               </p>
-              <div className="flex items-center gap-3">
-                {SOCIAL_LINKS.map(({ label, href, Icon }) => (
-                  <a
-                    key={label}
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={label}
-                    className="w-9 h-9 rounded-lg border border-white/10 flex items-center justify-center
-                               text-white/35 hover:text-brand-primary hover:border-brand-primary/40
-                               transition-colors duration-200"
-                  >
-                    <Icon />
-                  </a>
-                ))}
-              </div>
             </div>
 
             <div>
@@ -128,11 +107,11 @@ export default function Footer() {
               <ul className="flex flex-col gap-3.5">
                 <li>
                   <a
-                    href="mailto:hello@firstnationsdigital.com.au"
+                    href="mailto:janees@firstnationsdigital.co"
                     className="font-body text-base text-white/55 hover:text-brand-primary
                                transition-colors duration-200 break-all"
                   >
-                    hello@firstnationsdigital.com.au
+                    janees@firstnationsdigital.co
                   </a>
                 </li>
                 <li className="pt-1">
