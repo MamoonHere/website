@@ -57,7 +57,7 @@ export default function Hero() {
 
         <div className="flex flex-wrap gap-3 sm:gap-4 mb-10 animate-hero-fade-up [animation-delay:450ms]">
           <Link
-            href="/services"
+            href="/contact"
             className="inline-flex items-center gap-2 font-heading font-bold
                        text-[13px] sm:text-[14px] tracking-[0.18em]
                        px-6 py-3.5 sm:px-8 sm:py-4 rounded-md bg-brand-primary text-brand-dark
@@ -73,7 +73,7 @@ export default function Hero() {
                        px-6 py-3.5 sm:px-8 sm:py-4 rounded-md border border-white/20 text-white/70
                        hover:border-brand-primary hover:text-white transition-colors duration-200"
           >
-            AI FOR YOU
+            CONTACT US
           </Link>
         </div>
 
