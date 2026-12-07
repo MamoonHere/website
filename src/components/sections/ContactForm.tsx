@@ -121,7 +121,7 @@ export default function ContactForm() {
             id="company"
             type="text"
             autoComplete="organization"
-            placeholder="Acme Corp"
+            placeholder="Horizon Group"
             value={fields.company}
             onChange={set("company")}
             className={inputBase}
@@ -152,7 +152,7 @@ export default function ContactForm() {
             type="email"
             required
             autoComplete="email"
-            placeholder="jane@acmecorp.com"
+            placeholder="jane@horizongroup.com"
             value={fields.email}
             onChange={set("email")}
             className={inputBase}
