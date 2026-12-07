@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { INDUSTRIES } from "@/constants";
 
-const CALENDAR_URL = "https://calendly.com/firstnationsdigital";
+const CALENDAR_URL = "https://calendar.app.google/rpfbyLxbZSSddKTbA";
 
 type FormState = "idle" | "submitting" | "success" | "error";
 
